@@ -50,3 +50,7 @@ Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Contributing
 
 Got a Cedar-related project to add? Please read [CONTRIBUTING.md](CONTRIBUTING.md) and open a pull request.
+
+## License
+
+Licensed under the [Apache License, Version 2.0](LICENSE).

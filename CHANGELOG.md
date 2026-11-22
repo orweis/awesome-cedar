@@ -4,6 +4,9 @@ All notable changes to this list. Format based on [Keep a Changelog](https://kee
 
 ## 2026-11-20
 
+### License
+- The project is now licensed under the Apache License 2.0 (`LICENSE`).
+
 ### Added
 - CONTRIBUTING guide, link-check CI workflow (lychee) and Dependabot config for Actions.
 - Descriptions for every entry and vendor tags.
